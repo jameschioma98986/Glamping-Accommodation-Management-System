@@ -1,0 +1,2 @@
+# Glamping Accommodation Management System
+
